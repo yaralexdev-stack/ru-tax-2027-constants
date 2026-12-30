@@ -1,0 +1,129 @@
+{
+  "year": 2027,
+  "source": "https://toolka.ru/tools/",
+  "updated": "2026-12-30",
+  "mrot": {
+    "2026": 27093,
+    "2027": 28935,
+    "law": "ФЗ от 30.11.2026 № 357-ФЗ"
+  },
+  "livingWage": {
+    "rf": {
+      "perCapita": 20227,
+      "working": 22047,
+      "pensioner": 17395,
+      "child": 19620,
+      "law": "ФЗ от 30.11.2026 № 358-ФЗ"
+    },
+    "moscow": {
+      "perCapita": 26432,
+      "working": 30184,
+      "pensioner": 19787,
+      "child": 22845,
+      "law": "ПП Москвы от 10.11.2026 № 3004-ПП"
+    },
+    "spb": {
+      "perCapita": 22047,
+      "working": 24031,
+      "pensioner": 18960,
+      "child": 21386,
+      "law": "ПП СПб от 06.11.2026 № 933"
+    }
+  },
+  "productionCalendar": {
+    "law": "Постановление Правительства РФ от 17.09.2026 № 1187",
+    "calendarDays": 365,
+    "workingDays": 247,
+    "weekendAndHolidayDays": 118,
+    "hours": {
+      "40h": 1972,
+      "36h": 1774.4,
+      "24h": 1181.6
+    },
+    "transfers": {
+      "2027-01-02": "2027-11-05",
+      "2027-01-03": "2027-12-31",
+      "2027-02-20": "2027-02-22"
+    },
+    "shortenedDays": [
+      "2027-02-20",
+      "2027-04-30",
+      "2027-06-11",
+      "2027-11-03"
+    ]
+  },
+  "ipContributions": {
+    "fixed": 61154,
+    "onePercentThreshold": 300000,
+    "onePercentCap": 342923,
+    "maxTotal": 404077
+  },
+  "usn": {
+    "incomeLimit": 518850000,
+    "assetsLimit": 230600000,
+    "employeesLimit": 130,
+    "vatFreeThreshold": 20000000,
+    "vat5Limit": 288250000,
+    "baseVatRatePct": 22
+  },
+  "patentPsn": {
+    "incomeLimit": 15000000,
+    "ratePct": 6
+  },
+  "npd": {
+    "rateIndividualPct": 4,
+    "rateLegalPct": 6,
+    "sfrMinAnnual": 76388.4,
+    "sfrMaxAnnual": 611107.2
+  },
+  "ndflScale": [
+    {
+      "upTo": 2400000,
+      "ratePct": 13
+    },
+    {
+      "upTo": 5000000,
+      "ratePct": 15
+    },
+    {
+      "upTo": 20000000,
+      "ratePct": 18
+    },
+    {
+      "upTo": 50000000,
+      "ratePct": 20
+    },
+    {
+      "upTo": null,
+      "ratePct": 22
+    }
+  ],
+  "deductions": {
+    "property": 2000000,
+    "mortgageInterest": 3000000,
+    "socialCommon": 150000,
+    "childEducationPerChild": 110000,
+    "childIncomeLimit": 450000,
+    "child1": 1400,
+    "child2": 2800,
+    "child3Plus": 6000,
+    "childDisabled": 12000
+  },
+  "socialInsurance": {
+    "base2025": 2759000,
+    "base2026": 2979000,
+    "base2027": 3311000,
+    "maxAvgDaily2027": 7860.27,
+    "maternity140": 1100437.8,
+    "maternity156": 1226202.12,
+    "maternity194": 1524892.38,
+    "childcareMaxMonthly": 95580.88
+  },
+  "matkapitalForecast": {
+    "indexPct": 6.8,
+    "first": 778500,
+    "secondFull": 1028700,
+    "secondTopUp": 250300,
+    "lumpSumLimit": 10000
+  }
+}
